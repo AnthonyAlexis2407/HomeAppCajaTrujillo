@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "appbanco_s8"
+rootProject.name = "appmobilcajatrujillo"
 include(":app")
  
